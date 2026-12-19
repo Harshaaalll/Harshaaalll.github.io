@@ -27,7 +27,7 @@
     color: var(--text);
     font-family: 'DM Mono', monospace;
     font-weight: 300;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   /* NOISE TEXTURE OVERLAY */
@@ -74,8 +74,7 @@
     color: var(--text2);
     text-decoration: none;
     font-size: 0.78rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     transition: color 0.2s;
   }
   .nav-links a:hover { color: var(--text); }
@@ -83,6 +82,7 @@
   /* HERO */
   .hero {
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     align-items: center;
     padding: 0 3rem;
@@ -98,17 +98,6 @@
     background-size: 60px 60px;
     mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, black 20%, transparent 100%);
   }
-  .hero-glow {
-    position: absolute;
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    background: radial-gradient(circle, var(--glow) 0%, transparent 70%);
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-  }
   .hero-content {
     position: relative;
     max-width: 900px;
@@ -118,23 +107,14 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    font-size: 0.72rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.01em;
     color: var(--accent);
     border: 1px solid rgba(124,106,247,0.3);
     padding: 0.35rem 0.85rem;
     border-radius: 100px;
     margin-bottom: 2rem;
     background: rgba(124,106,247,0.06);
-  }
-  .hero-tag::before {
-    content: '';
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-    animation: pulse 2s infinite;
   }
   @keyframes pulse {
     0%, 100% { opacity: 1; }
@@ -181,7 +161,7 @@
     font-size: 0.85rem;
     letter-spacing: 0.02em;
     border-radius: 4px;
-    transition: all 0.2s;
+    transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s;
   }
   .btn-primary:hover { background: #9483f9; transform: translateY(-2px); }
   .btn-secondary {
@@ -198,7 +178,7 @@
     letter-spacing: 0.02em;
     border: 1px solid var(--border2);
     border-radius: 4px;
-    transition: all 0.2s;
+    transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s;
   }
   .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
   .hero-stats {
@@ -219,10 +199,9 @@
   }
   .stat-num span { color: var(--accent); }
   .stat-label {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text3);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.01em;
     margin-top: 0.25rem;
   }
 
@@ -231,9 +210,8 @@
     padding: 7rem 3rem;
   }
   .section-label {
-    font-size: 0.72rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.01em;
     color: var(--accent);
     margin-bottom: 1rem;
   }
@@ -296,7 +274,7 @@
   .edu-meta {
     display: flex;
     justify-content: space-between;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text3);
   }
   .edu-score { color: var(--accent2); }
@@ -307,14 +285,14 @@
     margin-top: 2rem;
   }
   .skill-tag {
-    font-size: 0.72rem;
-    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    letter-spacing: 0.01em;
     padding: 0.3rem 0.75rem;
     border: 1px solid var(--border2);
     border-radius: 100px;
     color: var(--text2);
     background: var(--bg3);
-    transition: all 0.2s;
+    transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s;
   }
   .skill-tag:hover {
     border-color: var(--accent);
@@ -342,9 +320,9 @@
     background: var(--border);
   }
   .exp-date {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text3);
-    letter-spacing: 0.05em;
+    letter-spacing: 0.01em;
     padding-top: 0.25rem;
     text-align: right;
     padding-right: 2rem;
@@ -394,7 +372,7 @@
     position: absolute;
     left: 0;
     color: var(--accent);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
   }
 
   /* PROJECTS */
@@ -408,7 +386,7 @@
     border-radius: 12px;
     padding: 1.75rem;
     background: var(--bg2);
-    transition: all 0.3s;
+    transition: color 0.3s, background-color 0.3s, border-color 0.3s, transform 0.3s, opacity 0.3s;
     position: relative;
     overflow: hidden;
     text-decoration: none;
@@ -421,7 +399,7 @@
     left: 0;
     right: 0;
     height: 2px;
-    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    background: var(--accent);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s;
@@ -445,7 +423,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.3rem;
+    font-size: 0.85rem;
+    color: var(--accent);
     background: rgba(124,106,247,0.1);
     border: 1px solid rgba(124,106,247,0.2);
   }
@@ -475,8 +454,8 @@
     gap: 0.4rem;
   }
   .project-tag {
-    font-size: 0.68rem;
-    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    letter-spacing: 0.01em;
     padding: 0.2rem 0.6rem;
     border-radius: 4px;
     background: var(--bg3);
@@ -484,7 +463,7 @@
     color: var(--text3);
   }
   .project-result {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--accent2);
     margin-top: 1rem;
     padding-top: 1rem;
@@ -518,7 +497,7 @@
     border: 1px solid var(--border);
     border-radius: 8px;
     text-decoration: none;
-    transition: all 0.2s;
+    transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s;
     background: var(--bg2);
   }
   .contact-link:hover {
@@ -539,10 +518,9 @@
     flex: 1;
   }
   .contact-link-label {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text3);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.01em;
   }
   .contact-link-value {
     font-size: 0.85rem;
@@ -565,9 +543,9 @@
     align-items: center;
   }
   footer p {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text3);
-    letter-spacing: 0.05em;
+    letter-spacing: 0.01em;
   }
   footer span { color: var(--accent); }
 
@@ -581,6 +559,12 @@
   }
   .highlight { color: var(--accent); }
   .highlight2 { color: var(--accent2); }
+
+  /* accessibility and motion */
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
 </style>
 </head>
 <body>
@@ -623,7 +607,7 @@
         <div class="stat-label">Audit time reduced</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">19</div>
+        <div class="stat-num">20</div>
         <div class="stat-label">Projects built</div>
       </div>
       <div class="stat-item">
@@ -732,13 +716,13 @@
         <div class="edu-degree">B.E. Electrical & Electronics Engineering</div>
         <div class="edu-degree" style="color:var(--accent);font-size:0.75rem;">Minor: Computing & Intelligence (ML, AI, DB Systems)</div>
         <div class="edu-meta">
-          <span>2022 — 2026</span>
+          <span>2022 to 2026</span>
           <span class="edu-score">CGPA 6.9</span>
         </div>
       </div>
       <div class="education-item">
         <div class="edu-school">MDS Public School</div>
-        <div class="edu-degree">Class XII — CBSE</div>
+        <div class="edu-degree">Class XII, CBSE</div>
         <div class="edu-meta">
           <span>2021</span>
           <span class="edu-score">92.2%</span>
@@ -746,14 +730,14 @@
       </div>
       <div class="education-item">
         <div class="edu-school">St. Paul's Convent School</div>
-        <div class="edu-degree">Class X — CBSE</div>
+        <div class="edu-degree">Class X, CBSE</div>
         <div class="edu-meta">
           <span>2019</span>
           <span class="edu-score">91.2%</span>
         </div>
       </div>
       <div style="margin-top:2rem;padding:1.5rem;border:1px solid rgba(79,195,161,0.2);border-radius:8px;background:rgba(79,195,161,0.04);">
-        <div style="font-size:0.72rem;color:var(--accent2);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem;">Coursework Highlights</div>
+        <div style="font-size:0.72rem;color:var(--accent2);margin-bottom:0.75rem;">Coursework Highlights</div>
         <div style="font-size:0.8rem;color:var(--text2);line-height:1.8;">
           Machine Learning · Statistics & Probability for Analytics ·
           Database Systems · Artificial Intelligence · DSA ·
@@ -852,12 +836,28 @@
   <h2 class="section-title">Things I've <em>shipped</em></h2>
   <div class="projects-grid">
 
-    <a href="portfolio.html#regrag" class="project-card">
+    <a href="portfolio.html#nvidia-catalog" class="project-card">
       <div class="project-header">
-        <div class="project-icon">📜</div>
+        <div class="project-icon">01</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">RegRAG — RBI Banking-Regulation RAG Benchmark</div>
+      <div class="project-title">NVIDIA Marketplace Catalog: Sourced Catalog and Demo Agent</div>
+      <div class="project-desc">Rapidflare take-home assignment (Forward Deployed Engineer role). A Python pipeline turns 20 product datasheets into one Excel catalog with no LLM, and every value keeps its file and page. An MCP demo agent answers buyers' questions from it: code filters, compares and ranks, and the model only explains.</div>
+      <div class="project-tags">
+        <span class="project-tag">Document Extraction</span>
+        <span class="project-tag">MCP</span>
+        <span class="project-tag">Claude Desktop</span>
+        <span class="project-tag">pytest</span>
+      </div>
+      <div class="project-result">652 facts, each with file and page · 466 of 466 table values found on their cited page · 169 tests</div>
+    </a>
+
+    <a href="portfolio.html#regrag" class="project-card">
+      <div class="project-header">
+        <div class="project-icon">02</div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-title">RegRAG: RBI Banking-Regulation RAG Benchmark</div>
       <div class="project-desc">Question answering over RBI Master Directions with page citations, and a benchmark of six RAG designs on the same questions. An evidence gate abstains with "not found" when the documents do not support an answer. Early development.</div>
       <div class="project-tags">
         <span class="project-tag">RAG</span>
@@ -870,10 +870,10 @@
 
     <a href="portfolio.html#negotiation-gate" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🎙️</div>
+        <div class="project-icon">03</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">Collections Voice Agent — Deterministic Negotiation Gate</div>
+      <div class="project-title">Collections Voice Agent: Deterministic Negotiation Gate</div>
       <div class="project-desc">A production Gemini Live agent for loan-collection calls in 10 languages. Negotiation policy lives in a Python gate that approves or refuses each tool call before the model speaks. Delivered for Jana Small Finance Bank, Swarnodhayam MFI, Fusion MFI, Seed Fincap and Satin.</div>
       <div class="project-tags">
         <span class="project-tag">Gemini Live</span>
@@ -886,10 +886,10 @@
 
     <a href="portfolio.html#voice-agent-audit" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🎙️</div>
+        <div class="project-icon">04</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">Voice Agent Audit — Evaluating a Hinglish Voice Agent</div>
+      <div class="project-title">Voice Agent Audit: Evaluating a Hinglish Voice Agent</div>
       <div class="project-desc">Evaluation kit for a Hinglish payment-reminder voice agent: rule checks, an LLM judge checked against human labels, and hybrid retrieval over a pgvector policy corpus, served with FastAPI, Redis and Langfuse tracing.</div>
       <div class="project-tags">
         <span class="project-tag">LLM Evals</span>
@@ -902,10 +902,10 @@
 
     <a href="portfolio.html#sanwaad" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🛠️</div>
+        <div class="project-icon">05</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">Sanwaad — Multi-Agent Complaint Resolution</div>
+      <div class="project-title">Sanwaad: Multi-Agent Complaint Resolution</div>
       <div class="project-desc">Multi-agent system that turns public complaints into resolved cases. LangGraph pipeline with hybrid RAG, policy-grounded replies, and human approval on every money action. 472 tests and trace-level evals.</div>
       <div class="project-tags">
         <span class="project-tag">LangGraph</span>
@@ -918,7 +918,7 @@
 
     <a href="portfolio.html#stanchart" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🏦</div>
+        <div class="project-icon">06</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">LMA Clause Identification Tool</div>
@@ -934,7 +934,7 @@
 
     <a href="portfolio.html#autotrans" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🌐</div>
+        <div class="project-icon">07</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">AutoTransFlow</div>
@@ -950,7 +950,7 @@
 
     <a href="portfolio.html#dgliger" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🤖</div>
+        <div class="project-icon">08</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">RAG Chatbot</div>
@@ -966,7 +966,7 @@
 
     <a href="portfolio.html#ocr" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🏥</div>
+        <div class="project-icon">09</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Medical Bill OCR & Fraud Detection</div>
@@ -982,7 +982,7 @@
 
     <a href="portfolio.html#asr" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🎙️</div>
+        <div class="project-icon">10</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Multilingual ASR System</div>
@@ -998,7 +998,7 @@
 
     <a href="portfolio.html#market" class="project-card">
       <div class="project-header">
-        <div class="project-icon">📈</div>
+        <div class="project-icon">11</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Market Analysis Using LLMs</div>
@@ -1014,10 +1014,10 @@
 
     <a href="portfolio.html#opsagent" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🧭</div>
+        <div class="project-icon">12</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">OpsAgent — Autonomous Browser Operator</div>
+      <div class="project-title">OpsAgent: Autonomous Browser Operator</div>
       <div class="project-desc">AI agent that completes back-office tasks in a real browser using a plan-act-verify loop. Approval gates enforced in code, and an independent verifier that re-reads the ERP without an LLM.</div>
       <div class="project-tags">
         <span class="project-tag">Gemini</span>
@@ -1030,10 +1030,10 @@
 
     <a href="portfolio.html#audit-insight" class="project-card">
       <div class="project-header">
-        <div class="project-icon">📊</div>
+        <div class="project-icon">13</div>
         <span class="project-arrow">↗</span>
       </div>
-      <div class="project-title">Audit Insight — NLP Analytics</div>
+      <div class="project-title">Audit Insight: NLP Analytics</div>
       <div class="project-desc">End-to-end NLP pipeline for audit text analysis. RoBERTa sentiment classification, Gensim LDA topic modeling, KMeans clustering with t-SNE visualization, and Streamlit dashboard.</div>
       <div class="project-tags">
         <span class="project-tag">RoBERTa</span>
@@ -1046,7 +1046,7 @@
 
     <a href="portfolio.html#career-copilot" class="project-card">
       <div class="project-header">
-        <div class="project-icon">⚡</div>
+        <div class="project-icon">14</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Career Copilot 2.0</div>
@@ -1062,7 +1062,7 @@
 
     <a href="portfolio.html#airfare-ml" class="project-card">
       <div class="project-header">
-        <div class="project-icon">✈️</div>
+        <div class="project-icon">15</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">AirFare-ML</div>
@@ -1078,7 +1078,7 @@
 
     <a href="portfolio.html#hasthkala-setu" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🎨</div>
+        <div class="project-icon">16</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Hastkala Setu</div>
@@ -1094,7 +1094,7 @@
 
     <a href="portfolio.html#road-safety" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🚦</div>
+        <div class="project-icon">17</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Road Safety NLP Analysis</div>
@@ -1110,7 +1110,7 @@
 
     <a href="portfolio.html#hydera-analytics" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🏗️</div>
+        <div class="project-icon">18</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">HydRERA Analytics</div>
@@ -1126,7 +1126,7 @@
 
     <a href="portfolio.html#kg-rag" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🔗</div>
+        <div class="project-icon">19</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">Knowledge Graph RAG for Legal AI</div>
@@ -1142,7 +1142,7 @@
 
     <a href="portfolio.html#stemcells-dbms" class="project-card">
       <div class="project-header">
-        <div class="project-icon">🧬</div>
+        <div class="project-icon">20</div>
         <span class="project-arrow">↗</span>
       </div>
       <div class="project-title">StemCells DBMS</div>
@@ -1209,22 +1209,22 @@
     </div>
     <div>
       <div style="padding:2rem;border:1px solid var(--border);border-radius:12px;background:var(--bg2);">
-        <div style="font-size:0.72rem;color:var(--text3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.5rem;">Quick summary</div>
+        <div style="font-size:0.72rem;color:var(--text3);margin-bottom:1.5rem;">Quick summary</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
           <div style="padding:1rem;background:var(--bg3);border-radius:8px;">
-            <div style="font-size:0.68rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.4rem;">Role</div>
+            <div style="font-size:0.68rem;color:var(--text3);margin-bottom:0.4rem;">Role</div>
             <div style="font-size:0.85rem;color:var(--text);">AI Engineer</div>
           </div>
           <div style="padding:1rem;background:var(--bg3);border-radius:8px;">
-            <div style="font-size:0.68rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.4rem;">Location</div>
+            <div style="font-size:0.68rem;color:var(--text3);margin-bottom:0.4rem;">Location</div>
             <div style="font-size:0.85rem;color:var(--text);">Bangalore</div>
           </div>
           <div style="padding:1rem;background:var(--bg3);border-radius:8px;">
-            <div style="font-size:0.68rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.4rem;">Status</div>
+            <div style="font-size:0.68rem;color:var(--text3);margin-bottom:0.4rem;">Status</div>
             <div style="font-size:0.85rem;color:var(--accent2);">Open to opportunities</div>
           </div>
           <div style="padding:1rem;background:var(--bg3);border-radius:8px;">
-            <div style="font-size:0.68rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.4rem;">Focus</div>
+            <div style="font-size:0.68rem;color:var(--text3);margin-bottom:0.4rem;">Focus</div>
             <div style="font-size:0.85rem;color:var(--text);">Voice agents · NLP · GenAI</div>
           </div>
         </div>

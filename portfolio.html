@@ -41,12 +41,12 @@
   }
   .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--text); text-decoration: none; }
   .nav-logo span { color: var(--accent); }
-  .nav-back { font-size: 0.78rem; color: var(--text2); text-decoration: none; letter-spacing: 0.05em; transition: color 0.2s; }
+  .nav-back { font-size: 0.78rem; color: var(--text2); text-decoration: none; letter-spacing: 0.01em; transition: color 0.2s; }
   .nav-back:hover { color: var(--accent); }
 
   /* PAGE HEADER */
   .page-header { padding: 5rem 3rem 3rem; border-bottom: 1px solid var(--border); }
-  .page-header-label { font-size: 0.72rem; color: var(--accent); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 1rem; }
+  .page-header-label { font-size: 0.75rem; color: var(--accent); letter-spacing: 0.01em; margin-bottom: 1rem; }
   .page-header h1 {
     font-family: 'Syne', sans-serif; font-weight: 800;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
@@ -58,24 +58,24 @@
     display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;
     padding-top: 1.5rem; border-top: 1px solid var(--border);
   }
-  .legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; color: var(--text3); letter-spacing: 0.05em; }
+  .legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; color: var(--text3); letter-spacing: 0.01em; }
   .legend-dot { width: 10px; height: 10px; border-radius: 2px; }
 
   /* PROJECT NAV */
   .project-nav { display: flex; gap: 0.5rem; padding: 1.5rem 3rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; position: sticky; top: 56px; background: rgba(10,10,15,0.95); backdrop-filter: blur(20px); z-index: 50; }
   .project-nav::-webkit-scrollbar { display: none; }
   .proj-nav-btn {
-    white-space: nowrap; font-size: 0.72rem; letter-spacing: 0.05em;
+    white-space: nowrap; font-size: 0.75rem; letter-spacing: 0.01em;
     padding: 0.4rem 1rem; border-radius: 100px;
     border: 1px solid var(--border2); background: transparent; color: var(--text2);
-    cursor: pointer; transition: all 0.2s; text-decoration: none;
+    cursor: pointer; transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s; text-decoration: none;
   }
   .proj-nav-btn:hover, .proj-nav-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(124,106,247,0.08); }
 
   /* PROJECT SECTIONS */
   .project-section { padding: 5rem 3rem; border-bottom: 1px solid var(--border); }
   .proj-header { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: start; margin-bottom: 2.5rem; }
-  .proj-number { font-size: 0.72rem; color: var(--text3); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
+  .proj-number { font-size: 0.75rem; color: var(--text3); letter-spacing: 0.01em; margin-bottom: 0.5rem; }
   .proj-title {
     font-family: 'Syne', sans-serif; font-weight: 800;
     font-size: clamp(1.8rem, 3vw, 2.8rem);
@@ -83,7 +83,7 @@
   }
   .proj-subtitle { font-size: 0.9rem; color: var(--text2); line-height: 1.7; max-width: 700px; }
   .proj-tags { display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-end; }
-  .proj-tag { font-size: 0.68rem; letter-spacing: 0.08em; padding: 0.25rem 0.75rem; border-radius: 4px; text-transform: uppercase; }
+  .proj-tag { font-size: 0.75rem; letter-spacing: 0.01em; padding: 0.25rem 0.75rem; border-radius: 4px; }
   .tag-nlp { background: rgba(124,106,247,0.12); color: #9483f9; border: 1px solid rgba(124,106,247,0.2); }
   .tag-cv { background: rgba(79,195,161,0.12); color: var(--accent2); border: 1px solid rgba(79,195,161,0.2); }
   .tag-llm { background: rgba(245,166,35,0.12); color: var(--accent3); border: 1px solid rgba(245,166,35,0.2); }
@@ -107,7 +107,7 @@
     margin-bottom: 2.5rem;
   }
   .tldr-cell { padding: 1.5rem; background: var(--bg2); }
-  .tldr-label { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.6rem; }
+  .tldr-label { font-size: 0.75rem; letter-spacing: 0.01em; margin-bottom: 0.6rem; }
   .tldr-cell.problem .tldr-label { color: var(--accent4); }
   .tldr-cell.approach .tldr-label { color: var(--accent); }
   .tldr-cell.impact .tldr-label { color: var(--accent2); }
@@ -118,7 +118,7 @@
   .metrics-row { display: flex; gap: 1px; background: var(--border); border-radius: 12px; overflow: hidden; margin-bottom: 3rem; }
   .metric-box { flex: 1; padding: 1.5rem; background: var(--bg2); text-align: center; min-width: 120px; }
   .metric-val { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 2rem; letter-spacing: -0.04em; color: var(--text); line-height: 1; margin-bottom: 0.4rem; }
-  .metric-label { font-size: 0.68rem; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; }
+  .metric-label { font-size: 0.75rem; color: var(--text3); letter-spacing: 0.01em; }
 
   /* SVG FLOWCHART CONTAINER */
   .flowchart-wrap {
@@ -131,7 +131,7 @@
   }
   .flowchart-title {
     font-family: 'Syne', sans-serif; font-weight: 600;
-    font-size: 0.85rem; letter-spacing: 0.05em;
+    font-size: 0.85rem; letter-spacing: 0.01em;
     color: var(--text); margin-bottom: 0.4rem;
   }
   .flowchart-caption {
@@ -163,7 +163,7 @@
   }
   .wf-step-title { font-family: 'Syne', sans-serif; font-weight: 600; font-size: 0.85rem; color: var(--text); margin-bottom: 0.5rem; }
   .wf-step-desc { font-size: 0.75rem; color: var(--text2); line-height: 1.6; margin-bottom: 0.6rem; }
-  .wf-step-tech { font-size: 0.68rem; color: var(--accent3); letter-spacing: 0.05em; padding-top: 0.5rem; border-top: 1px solid var(--border); }
+  .wf-step-tech { font-size: 0.75rem; color: var(--accent3); letter-spacing: 0.01em; padding-top: 0.5rem; border-top: 1px solid var(--border); }
 
   /* TWO COLUMNS */
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2rem; }
@@ -171,20 +171,20 @@
   .info-block { padding: 1.5rem; border: 1px solid var(--border); border-radius: 12px; background: var(--bg2); }
   .info-block-title {
     font-family: 'Syne', sans-serif; font-weight: 600;
-    font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;
+    font-size: 0.8rem; letter-spacing: 0.01em;
     color: var(--text2); margin-bottom: 1rem;
     padding-bottom: 0.75rem; border-bottom: 1px solid var(--border);
   }
   .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
   .info-list li { font-size: 0.8rem; color: var(--text2); line-height: 1.6; padding-left: 1rem; position: relative; }
-  .info-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 0.6rem; top: 0.3rem; }
+  .info-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem; top: 0.3rem; }
   .info-list li strong { color: var(--text); font-weight: 500; }
 
   /* INSIGHT BOX */
   .insight-box { padding: 1.5rem 2rem; border-left: 3px solid var(--accent); background: rgba(124,106,247,0.04); border-radius: 0 8px 8px 0; margin-bottom: 2rem; }
   .insight-box.green { border-color: var(--accent2); background: rgba(79,195,161,0.04); }
   .insight-box.amber { border-color: var(--accent3); background: rgba(245,166,35,0.04); }
-  .insight-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 0.5rem; }
+  .insight-label { font-size: 0.75rem; letter-spacing: 0.01em; color: var(--accent); margin-bottom: 0.5rem; }
   .insight-box.green .insight-label { color: var(--accent2); }
   .insight-box.amber .insight-label { color: var(--accent3); }
   .insight-text { font-size: 0.85rem; color: var(--text2); line-height: 1.7; }
@@ -197,7 +197,7 @@
     border: 1px solid var(--border2); border-radius: 8px;
     text-decoration: none;
     font-family: 'Syne', sans-serif; font-weight: 600; font-size: 0.82rem;
-    color: var(--text); transition: all 0.2s; background: var(--bg2); margin-top: 1rem;
+    color: var(--text); transition: color 0.2s, background-color 0.2s, border-color 0.2s, transform 0.2s, opacity 0.2s; background: var(--bg2); margin-top: 1rem;
   }
   .github-link:hover { border-color: var(--accent); color: var(--accent); background: rgba(124,106,247,0.06); }
 
@@ -235,8 +235,14 @@
   .proj-19 .metric-val { color: var(--accent3); }
 
   footer { padding: 2rem 3rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-  footer p { font-size: 0.72rem; color: var(--text3); }
+  footer p { font-size: 0.75rem; color: var(--text3); }
   footer a { color: var(--accent); text-decoration: none; }
+
+  /* accessibility and motion */
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
 </style>
 </head>
 <body>
@@ -247,9 +253,9 @@
 </nav>
 
 <div class="page-header">
-  <div class="page-header-label">Project Portfolio — 2024 / 2026</div>
+  <div class="page-header-label">Project Portfolio, 2024 to 2026</div>
   <h1>Multiple projects.<br><em>All built to ship.</em></h1>
-  <p>Each project below is presented in three layers — a <strong style="color:var(--text)">non-technical TL;DR</strong> for stakeholders, a <strong style="color:var(--text)">visual workflow</strong> showing how the system thinks, and a <strong style="color:var(--text)">deep technical breakdown</strong> for engineers. 19 projects spanning NLP pipelines at a global bank, knowledge-graph RAG for legal AI, real estate analytics, career AI platforms, fraud detection, and speech recognition — every system here was built to be deployed, not just demoed.</p>
+  <p>Each project below is presented in three layers — a <strong style="color:var(--text)">non-technical TL;DR</strong> for stakeholders, a <strong style="color:var(--text)">visual workflow</strong> showing how the system thinks, and a <strong style="color:var(--text)">deep technical breakdown</strong> for engineers. 20 projects spanning NLP pipelines at a global bank, knowledge-graph RAG for legal AI, real estate analytics, career AI platforms, fraud detection, and speech recognition — every system here was built to be deployed, not just demoed.</p>
   <div class="header-legend">
     <div class="legend-item"><span class="legend-dot" style="background:var(--accent4);"></span>Problem framing</div>
     <div class="legend-item"><span class="legend-dot" style="background:var(--accent);"></span>Approach &amp; architecture</div>
@@ -259,34 +265,195 @@
 </div>
 
 <div class="project-nav">
-  <a href="#regrag" class="proj-nav-btn">01 · RegRAG</a>
-  <a href="#negotiation-gate" class="proj-nav-btn">02 · Negotiation Gate</a>
-  <a href="#voice-agent-audit" class="proj-nav-btn">03 · Voice Agent Audit</a>
-  <a href="#sanwaad" class="proj-nav-btn">04 · Sanwaad</a>
-  <a href="#stanchart" class="proj-nav-btn">05 · LMA Clause Tool</a>
-  <a href="#autotrans" class="proj-nav-btn">06 · AutoTransFlow</a>
-  <a href="#dgliger" class="proj-nav-btn">07 · RAG Chatbot</a>
-  <a href="#ocr" class="proj-nav-btn">08 · Medical Bill OCR</a>
-  <a href="#asr" class="proj-nav-btn">09 · Multilingual ASR</a>
-  <a href="#market" class="proj-nav-btn">10 · Market Analysis</a>
-  <a href="#opsagent" class="proj-nav-btn">11 · OpsAgent</a>
-  <a href="#audit-insight" class="proj-nav-btn">12 · Audit Insight</a>
-  <a href="#career-copilot" class="proj-nav-btn">13 · Career Copilot</a>
-  <a href="#airfare-ml" class="proj-nav-btn">14 · AirFare-ML</a>
-  <a href="#hasthkala-setu" class="proj-nav-btn">15 · Hastkala Setu</a>
-  <a href="#road-safety" class="proj-nav-btn">16 · Road Safety NLP</a>
-  <a href="#hydera-analytics" class="proj-nav-btn">17 · HydRERA Analytics</a>
-  <a href="#kg-rag" class="proj-nav-btn">18 · KG-RAG Legal AI</a>
-  <a href="#stemcells-dbms" class="proj-nav-btn">19 · StemCells DBMS</a>
+  <a href="#nvidia-catalog" class="proj-nav-btn">01 · NVIDIA Catalog</a>
+  <a href="#regrag" class="proj-nav-btn">02 · RegRAG</a>
+  <a href="#negotiation-gate" class="proj-nav-btn">03 · Negotiation Gate</a>
+  <a href="#voice-agent-audit" class="proj-nav-btn">04 · Voice Agent Audit</a>
+  <a href="#sanwaad" class="proj-nav-btn">05 · Sanwaad</a>
+  <a href="#stanchart" class="proj-nav-btn">06 · LMA Clause Tool</a>
+  <a href="#autotrans" class="proj-nav-btn">07 · AutoTransFlow</a>
+  <a href="#dgliger" class="proj-nav-btn">08 · RAG Chatbot</a>
+  <a href="#ocr" class="proj-nav-btn">09 · Medical Bill OCR</a>
+  <a href="#asr" class="proj-nav-btn">10 · Multilingual ASR</a>
+  <a href="#market" class="proj-nav-btn">11 · Market Analysis</a>
+  <a href="#opsagent" class="proj-nav-btn">12 · OpsAgent</a>
+  <a href="#audit-insight" class="proj-nav-btn">13 · Audit Insight</a>
+  <a href="#career-copilot" class="proj-nav-btn">14 · Career Copilot</a>
+  <a href="#airfare-ml" class="proj-nav-btn">15 · AirFare-ML</a>
+  <a href="#hasthkala-setu" class="proj-nav-btn">16 · Hastkala Setu</a>
+  <a href="#road-safety" class="proj-nav-btn">17 · Road Safety NLP</a>
+  <a href="#hydera-analytics" class="proj-nav-btn">18 · HydRERA Analytics</a>
+  <a href="#kg-rag" class="proj-nav-btn">19 · KG-RAG Legal AI</a>
+  <a href="#stemcells-dbms" class="proj-nav-btn">20 · StemCells DBMS</a>
 </div>
 
 <!-- =========================================================
-     PROJECT 1 — REGRAG
+     PROJECT 1 — NVIDIA MARKETPLACE CATALOG (ASSIGNMENT)
+========================================================= -->
+<div class="project-section proj-18" id="nvidia-catalog">
+  <div class="proj-header">
+    <div>
+      <div class="proj-number">Project 1 · Rapidflare FDE take-home · Dec 2026</div>
+      <div class="proj-title">NVIDIA Marketplace Catalog:<br>Sourced Catalog and Demo Agent</div>
+      <div class="proj-subtitle">A take-home assignment for a Forward Deployed Engineer role at Rapidflare: a pre-sales demo built on 20 product datasheets. A Python pipeline turns the PDFs into one Excel catalog with no LLM, and every value keeps its file and page. A demo agent then answers product questions from that catalog: code filters, compares and ranks, and the model only explains.</div>
+    </div>
+    <div class="proj-tags">
+      <span class="proj-tag tag-data">Document extraction</span>
+      <span class="proj-tag tag-llm">MCP Agent</span>
+      <span class="proj-tag tag-nlp">Pre-sales demo</span>
+    </div>
+  </div>
+
+  <div class="tldr-box">
+    <div class="tldr-cell problem">
+      <div class="tldr-label">The Problem</div>
+      <div class="tldr-text">A sales rep needs to answer buyers' product questions from 20 datasheets. Headline figures in the summaries often differ from the spec tables, and <strong>a wrong spec or an end-of-life product recommended to a customer is costly.</strong></div>
+    </div>
+    <div class="tldr-cell approach">
+      <div class="tldr-label">The Approach</div>
+      <div class="tldr-text">A deterministic pipeline (no LLM, checked by a test) builds a fact list where <strong>every value carries its file, page and how it was read</strong>. An MCP server exposes five catalog tools to Claude Desktop, and the rules (customer vs Sales mode, end-of-life handling, comparability) <strong>live in code, not in the prompt</strong>.</div>
+    </div>
+    <div class="tldr-cell impact">
+      <div class="tldr-label">The Impact</div>
+      <div class="tldr-text">One run turns <strong>20 PDFs into 652 sourced facts</strong> across a 7-sheet workbook. All <strong>466 table values were found on their cited page</strong> by an automated check, <strong>89 QA flags</strong> are routed to customers or Sales, and the build is byte-for-byte repeatable.</div>
+    </div>
+  </div>
+
+  <div class="metrics-row">
+    <div class="metric-box"><div class="metric-val">20</div><div class="metric-label">Datasheets read</div></div>
+    <div class="metric-box"><div class="metric-val">652</div><div class="metric-label">Facts, each with file and page</div></div>
+    <div class="metric-box"><div class="metric-val">466/466</div><div class="metric-label">Table values found on cited page</div></div>
+    <div class="metric-box"><div class="metric-val">169</div><div class="metric-label">Tests passing</div></div>
+  </div>
+
+  <div class="section-sub">System Architecture: code decides, the model explains</div>
+  <div class="flowchart-wrap">
+    <div class="flowchart-title">Datasheet PDFs → extract → normalise → sourced facts → Excel catalog → catalog tools → Claude Desktop</div>
+    <div class="flowchart-caption">Part I is code and config only. Part II gives the model tools that filter, compare and rank, so it never answers from memory.</div>
+    <svg class="flowchart-svg" viewBox="0 0 1100 360" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr20" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#4fc3a1"/>
+        </marker>
+        <linearGradient id="g20" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#4fc3a1" stop-opacity="0.15"/>
+          <stop offset="100%" stop-color="#4fc3a1" stop-opacity="0.05"/>
+        </linearGradient>
+      </defs>
+      <text x="30" y="22" fill="#6a6860" font-size="10" font-style="italic">Part I · pipeline, no LLM</text>
+      <rect x="30" y="34" width="210" height="100" rx="8" fill="#1a1a24" stroke="#4fc3a1" stroke-width="1.5"/>
+      <text x="135" y="60" text-anchor="middle" fill="#f0eee8" font-size="12" font-weight="700">20 datasheet PDFs</text>
+      <text x="135" y="78" text-anchor="middle" fill="#a09e9a" font-size="10">modules, edge systems,</text>
+      <text x="135" y="94" text-anchor="middle" fill="#a09e9a" font-size="10">developer and board kits</text>
+      <rect x="290" y="34" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="395" y="60" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">Extract</text>
+      <text x="395" y="78" text-anchor="middle" fill="#a09e9a" font-size="10">title, summary, table rows</text>
+      <text x="395" y="94" text-anchor="middle" fill="#a09e9a" font-size="10">with page numbers</text>
+      <text x="395" y="116" text-anchor="middle" fill="#f5a623" font-size="10" font-style="italic">pdfplumber</text>
+      <rect x="550" y="34" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="655" y="60" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">Normalise</text>
+      <text x="655" y="78" text-anchor="middle" fill="#a09e9a" font-size="10">77 attribute names to keys,</text>
+      <text x="655" y="94" text-anchor="middle" fill="#a09e9a" font-size="10">units and types (YAML config)</text>
+      <rect x="810" y="34" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="915" y="60" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">Facts + QA flags</text>
+      <text x="915" y="78" text-anchor="middle" fill="#a09e9a" font-size="10">one row per value</text>
+      <text x="915" y="94" text-anchor="middle" fill="#a09e9a" font-size="10">file, page, source type</text>
+      <text x="915" y="116" text-anchor="middle" fill="#f5a623" font-size="10" font-style="italic">the only source of truth</text>
+      <path d="M 240 84 L 290 84" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <path d="M 500 84 L 550 84" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <path d="M 760 84 L 810 84" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <path d="M 915 134 V 175 H 135 V 210" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <text x="150" y="200" fill="#6a6860" font-size="10" font-style="italic">Part II · demo agent</text>
+      <rect x="30" y="210" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="135" y="236" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">Excel catalog</text>
+      <text x="135" y="254" text-anchor="middle" fill="#a09e9a" font-size="10">7 sheets: Products, Sources,</text>
+      <text x="135" y="270" text-anchor="middle" fill="#a09e9a" font-size="10">Facts, QA_Flags and more</text>
+      <rect x="290" y="210" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="395" y="236" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">Catalog API</text>
+      <text x="395" y="254" text-anchor="middle" fill="#a09e9a" font-size="10">filter, compare, rank</text>
+      <text x="395" y="270" text-anchor="middle" fill="#a09e9a" font-size="10">mode rules in code</text>
+      <rect x="550" y="210" width="210" height="100" rx="8" fill="url(#g20)" stroke="#4fc3a1" stroke-width="2"/>
+      <text x="655" y="236" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">MCP server</text>
+      <text x="655" y="254" text-anchor="middle" fill="#a09e9a" font-size="10">5 tools, customer or</text>
+      <text x="655" y="270" text-anchor="middle" fill="#a09e9a" font-size="10">Sales mode set at start</text>
+      <rect x="810" y="210" width="210" height="100" rx="8" fill="#1a1a24" stroke="#4fc3a1" stroke-width="1.5"/>
+      <text x="915" y="236" text-anchor="middle" fill="#f0eee8" font-size="12" font-weight="700">Claude Desktop</text>
+      <text x="915" y="254" text-anchor="middle" fill="#a09e9a" font-size="10">answers with a source</text>
+      <text x="915" y="270" text-anchor="middle" fill="#a09e9a" font-size="10">on every line</text>
+      <text x="915" y="292" text-anchor="middle" fill="#f5a623" font-size="10" font-style="italic">the model only explains</text>
+      <path d="M 240 260 L 290 260" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <path d="M 500 260 L 550 260" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <path d="M 760 260 L 810 260" fill="none" stroke="#4fc3a1" stroke-width="1.5" marker-end="url(#arr20)"/>
+      <text x="550" y="345" text-anchor="middle" fill="#6a6860" font-size="10" font-style="italic">A test scans every import in the pipeline and fails if an AI library or AI API host appears.</text>
+    </svg>
+  </div>
+
+  <div class="section-sub">Step-by-step workflow</div>
+  <div class="workflow-steps">
+    <div class="wf-step">
+      <div class="wf-step-num">01</div>
+      <div class="wf-step-title">Extract and normalise</div>
+      <div class="wf-step-desc">Each PDF gives a title, a summary paragraph and a spec table. All 77 printed attribute names map to keys with units in the column names, and base and Super power modes stay in separate columns.</div>
+      <div class="wf-step-tech">Python · pdfplumber · PyYAML</div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-step-num">02</div>
+      <div class="wf-step-title">Facts and checks</div>
+      <div class="wf-step-desc">Every value becomes one fact with its file, page and source type. The table wins over the summary, a blank never means "No", and conflicts, gaps and notes become QA flags with an audience: customer or Sales.</div>
+      <div class="wf-step-tech">Fact model · QA_Flags · pytest</div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-step-num">03</div>
+      <div class="wf-step-title">Excel catalog</div>
+      <div class="wf-step-desc">Products and Sources are two pivots of the same fact list, so a person can check any cell in seconds. Two builds give the same bytes, which a test checks.</div>
+      <div class="wf-step-tech">openpyxl · CSV exports</div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-step-num">04</div>
+      <div class="wf-step-title">Demo agent</div>
+      <div class="wf-step-desc">An MCP server gives Claude Desktop tools to list attributes, search, get one product, compare products and log a follow-up. The mode comes from the server, so the model cannot switch to Sales mode.</div>
+      <div class="wf-step-tech">MCP · Claude Desktop</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="info-block">
+      <div class="info-block-title">Technical decisions</div>
+      <ul class="info-list">
+        <li><strong>No LLM in the pipeline:</strong> extraction is code and config only, so every value can be traced and the build can be repeated exactly.</li>
+        <li><strong>Code decides, the model explains:</strong> filtering, comparing and ranking happen in tools; the prompt only shapes the wording.</li>
+        <li><strong>Missing is not "No":</strong> a product with a missing value becomes a partial match, and a partial match is never a recommendation.</li>
+        <li><strong>Like for like only:</strong> AI performance is ranked only when the basis (precision and sparsity) matches, and TOPS is never ranked against FP4 TFLOPS.</li>
+      </ul>
+    </div>
+    <div class="info-block">
+      <div class="info-block-title">What review found</div>
+      <ul class="info-list">
+        <li><strong>Headline figures are often Super mode figures:</strong> all four summary-vs-table conflicts came from this.</li>
+        <li><strong>TOPS figures are rarely like for like:</strong> of 15 products with a TOPS row, 9 state no basis at all.</li>
+        <li><strong>Summary text is the weak spot:</strong> 73 of 134 summary clauses were not read by any pattern, and the README says so.</li>
+        <li><strong>Stack:</strong> Python, pdfplumber, openpyxl, PyYAML, MCP, pytest, Claude Desktop</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="insight-box">
+    <div class="insight-label">Key Insight</div>
+    <div class="insight-text"><strong>Put the rules where the model cannot bend them.</strong> Customer mode never lists an end-of-life product because the server, not the prompt, decides the mode. The model still words the answer, and that wording is not checked by code: the README lists this and the other limits openly.</div>
+  </div>
+
+  <a href="https://github.com/Harshaaalll/nvidia-marketplace-catalog-demo" target="_blank" class="github-link">
+    ⊕  View on GitHub  →  github.com/Harshaaalll/nvidia-marketplace-catalog-demo
+  </a>
+</div>
+
+<!-- =========================================================
+     PROJECT 2 — REGRAG
 ========================================================= -->
 <div class="project-section proj-18" id="regrag">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 1 · Personal Project · Nov 2026</div>
+      <div class="proj-number">Project 2 · Personal Project · Nov 2026</div>
       <div class="proj-title">RegRAG:<br>RBI Banking-Regulation RAG Benchmark</div>
       <div class="proj-subtitle">A question-answering tool and benchmark for RBI banking rules. It answers with page citations, says "not found" when the documents do not support an answer, and compares six RAG designs on the same questions.</div>
     </div>
@@ -319,7 +486,7 @@
     <div class="metric-box"><div class="metric-val">49</div><div class="metric-label">Unit tests</div></div>
   </div>
 
-    <div class="section-sub">System Architecture — Guardrails, retrieval, and an evidence gate</div>
+    <div class="section-sub">System Architecture: Guardrails, retrieval, and an evidence gate</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Question → guardrails → rewrite → pipeline → rerank → evidence gate → cited answer or "not found"</div>
     <div class="flowchart-caption">A question is checked for scope and personal data, rewritten, and sent to one of six retrieval designs. The top chunks are reranked, and an evidence gate decides whether the sources really support an answer. If they do not, the system abstains instead of guessing.</div>
@@ -450,12 +617,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 2 — COLLECTIONS VOICE AGENT: NEGOTIATION GATE
+     PROJECT 3 — COLLECTIONS VOICE AGENT: NEGOTIATION GATE
 ========================================================= -->
 <div class="project-section proj-19" id="negotiation-gate">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 2 · OTO Capital · Aug – Nov 2026</div>
+      <div class="proj-number">Project 3 · OTO Capital · Aug – Nov 2026</div>
       <div class="proj-title">Collections Voice Agent:<br>Deterministic Negotiation Gate</div>
       <div class="proj-subtitle">A production Gemini Live voice agent for loan-collection calls in 10 Indian languages, where negotiation policy lives in a Python state machine that approves or refuses every tool call before the model speaks. Delivered for Jana Small Finance Bank, Swarnodhayam MFI, Fusion MFI, Seed Fincap and Satin.</div>
     </div>
@@ -488,7 +655,7 @@
     <div class="metric-box"><div class="metric-val">10</div><div class="metric-label">Languages, 5 clients</div></div>
   </div>
 
-    <div class="section-sub">System Architecture — A gate between the model and the call</div>
+    <div class="section-sub">System Architecture: A gate between the model and the call</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Borrower call → Gemini Live → deterministic gate → tool response → telemetry, analytics and regression</div>
     <div class="flowchart-caption">The model proposes a tool call, and the Python gate approves or refuses it with a reason before anything is said. Every call writes telemetry that is joined to payments. A simulator and a committed regression suite keep each change honest.</div>
@@ -623,7 +790,7 @@
 <div class="project-section proj-17" id="voice-agent-audit">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 3 · Personal Project · Oct 2026</div>
+      <div class="proj-number">Project 4 · Personal Project · Oct 2026</div>
       <div class="proj-title">Voice Agent Audit:<br>Evaluating a Hinglish Voice Agent</div>
       <div class="proj-subtitle">Evaluation and audit kit for a Hinglish payment-reminder voice agent: rule checks, an LLM judge checked against human labels, hybrid retrieval evals, and a FastAPI service on PostgreSQL with pgvector.</div>
     </div>
@@ -656,7 +823,7 @@
     <div class="metric-box"><div class="metric-val">175</div><div class="metric-label">Tests</div></div>
   </div>
 
-    <div class="section-sub">System Architecture — Layered evaluation and a retrieval service</div>
+    <div class="section-sub">System Architecture: Layered evaluation and a retrieval service</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Synthetic call → agent → rule checks → judge checked against humans → retrieval and service</div>
     <div class="flowchart-caption">Practice calls with known answers go to the agent. Rules catch the clear mistakes, and a second model judges the rest. Its agreement with human labels is measured before it is trusted. The same agent is also served with retrieved policy, traced and queued.</div>
@@ -789,7 +956,7 @@
 <div class="project-section proj-15" id="sanwaad">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 4 · Personal Project · Sep 2026</div>
+      <div class="proj-number">Project 5 · Personal Project · Sep 2026</div>
       <div class="proj-title">Sanwaad:<br>Multi-Agent Complaint Resolution</div>
       <div class="proj-subtitle">Multi-agent complaint resolution with human-approved actions and trace-level evals. LangGraph · Gemini · hybrid RAG.</div>
     </div>
@@ -822,7 +989,7 @@
     <div class="metric-box"><div class="metric-val">0</div><div class="metric-label">Safety violations</div></div>
   </div>
 
-    <div class="section-sub">System Architecture — Multi-agent case pipeline</div>
+    <div class="section-sub">System Architecture: Multi-agent case pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Complaint → triage → grounded reply → validated fix → human approval</div>
     <div class="flowchart-caption">A complaint enters on the left. Agents classify the author, rank the case and retrieve policy; a reply is drafted and checked against that policy. Any money action is validated by code and paused for a person to approve the exact amount before it executes.</div>
@@ -956,12 +1123,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 2 — STANDARD CHARTERED LMA
+     PROJECT 3 — STANDARD CHARTERED LMA
 ========================================================= -->
 <div class="project-section proj-1" id="stanchart">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 5 · Standard Chartered GBS · Jul–Dec 2025</div>
+      <div class="proj-number">Project 6 · Standard Chartered GBS · Jul–Dec 2025</div>
       <div class="proj-title">LMA Clause<br>Identification Tool</div>
       <div class="proj-subtitle">A production NLP pipeline on Dataiku DSS that reads 100+ page Loan Market Association agreements and automatically flags every legally-significant clause — sanctions, indemnities, governing law — that compliance auditors must review. Ships with confidence calibration, semantic search, and an auditor-friendly threshold tuning UI.</div>
     </div>
@@ -997,7 +1164,7 @@
   </div>
 
   <!-- ARCHITECTURE FLOWCHART -->
-  <div class="section-sub">System Architecture — How the pipeline thinks</div>
+  <div class="section-sub">System Architecture: How the pipeline thinks</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">End-to-end clause identification pipeline</div>
     <div class="flowchart-caption">A 100+ page PDF enters on the left. By the time it exits on the right, every legally-significant clause has been classified, scored for confidence, and matched against a gold-standard reference — ready for auditor review.</div>
@@ -1151,12 +1318,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 3 — AUTOTRANSFLOW
+     PROJECT 4 — AUTOTRANSFLOW
 ========================================================= -->
 <div class="project-section proj-2" id="autotrans">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 6 · Standard Chartered GBS · Aug–Nov 2025</div>
+      <div class="proj-number">Project 7 · Standard Chartered GBS · Aug–Nov 2025</div>
       <div class="proj-title">AutoTransFlow:<br>Multilingual Document AI</div>
       <div class="proj-subtitle">A layout-preserving multilingual PDF translation system. Translates financial and legal documents into 200 languages while keeping the exact spatial structure — headings, tables, columns, signatures — intact. Runs entirely on local models with zero external API calls.</div>
     </div>
@@ -1190,7 +1357,7 @@
   </div>
 
   <!-- FLOWCHART -->
-  <div class="section-sub">System Architecture — Vision-first translation</div>
+  <div class="section-sub">System Architecture: Vision-first translation</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Layout-aware PDF translation pipeline</div>
     <div class="flowchart-caption">The trick: solve a translation problem with a computer vision model first. By detecting the geometry of every text block before translating, we know <em>where</em> each translated word must go on the page.</div>
@@ -1345,12 +1512,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 4 — RAG CHATBOT
+     PROJECT 5 — RAG CHATBOT
 ========================================================= -->
 <div class="project-section proj-3" id="dgliger">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 7 · DG Liger Consulting · Jun–Jul 2024</div>
+      <div class="proj-number">Project 8 · DG Liger Consulting · Jun–Jul 2024</div>
       <div class="proj-title">RAG Chatbot with<br>Conversational Memory</div>
       <div class="proj-subtitle">Production retrieval-augmented generation chatbot built over proprietary PDF documents. Multi-turn conversation support via LangChain's ConversationalRetrievalChain, with local StableLM Zephyr 3B inference — no external API calls, no data leakage.</div>
     </div>
@@ -1384,7 +1551,7 @@
   </div>
 
   <!-- FLOWCHART -->
-  <div class="section-sub">System Architecture — Two-phase RAG pipeline</div>
+  <div class="section-sub">System Architecture: Two-phase RAG pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Indexing phase (one-time) + Query phase (per question)</div>
     <div class="flowchart-caption">A RAG system has two distinct workflows. The top row runs once when documents are ingested. The bottom row runs every time a user asks a question.</div>
@@ -1552,12 +1719,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 5 — MEDICAL BILL OCR
+     PROJECT 6 — MEDICAL BILL OCR
 ========================================================= -->
 <div class="project-section proj-4" id="ocr">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 8 · Datathon · November 2025</div>
+      <div class="proj-number">Project 9 · Datathon · November 2025</div>
       <div class="proj-title">Medical Bill OCR &amp;<br>Fraud Detection</div>
       <div class="proj-subtitle">An end-to-end pipeline for extracting structured data from scanned hospital bills and automatically detecting fraudulent claims using four independent anomaly-detection algorithms running in parallel.</div>
     </div>
@@ -1592,7 +1759,7 @@
   </div>
 
   <!-- FLOWCHART -->
-  <div class="section-sub">System Architecture — Extraction + parallel fraud detection</div>
+  <div class="section-sub">System Architecture: Extraction + parallel fraud detection</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Two-stage pipeline: image → structured data → risk score</div>
     <div class="flowchart-caption">The four fraud checks run in <em>parallel</em>, not sequence — each catches a different attack pattern. Their outputs are weighted into a single risk score that drives an automated routing decision.</div>
@@ -1783,12 +1950,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 6 — ASR
+     PROJECT 7 — ASR
 ========================================================= -->
 <div class="project-section proj-5" id="asr">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 9 · BITS Hyderabad · Aug–Nov 2024</div>
+      <div class="proj-number">Project 10 · BITS Hyderabad · Aug–Nov 2024</div>
       <div class="proj-title">Multilingual ASR<br>in Low-Resource Languages</div>
       <div class="proj-subtitle">Automatic speech recognition for Urdu — a low-resource language. Zero-shot Whisper transcription with a two-stage post-processing pipeline including IndicBERT-based MLM error correction.</div>
     </div>
@@ -1822,7 +1989,7 @@
   </div>
 
   <!-- FLOWCHART -->
-  <div class="section-sub">System Architecture — Acoustic + linguistic two-pass</div>
+  <div class="section-sub">System Architecture: Acoustic + linguistic two-pass</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Specialist-models architecture: Whisper hears, IndicBERT reads</div>
     <div class="flowchart-caption">Instead of one giant model trying to do everything, we let two specialists each do what they're best at — Whisper handles audio, IndicBERT handles language. Their combination beats either alone.</div>
@@ -1998,12 +2165,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 7 — MARKET ANALYSIS
+     PROJECT 8 — MARKET ANALYSIS
 ========================================================= -->
 <div class="project-section proj-6" id="market">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 10 · Independent · Jun–Jul 2024</div>
+      <div class="proj-number">Project 11 · Independent · Jun–Jul 2024</div>
       <div class="proj-title">Market Analysis<br>Using LLMs</div>
       <div class="proj-subtitle">An automated financial news sentiment pipeline. Scrapes, summarises, and analyses 500+ articles using BART and RoBERTa, producing real-time sentiment scores served via a Flask API with a Streamlit dashboard.</div>
     </div>
@@ -2038,7 +2205,7 @@
   </div>
 
   <!-- FLOWCHART -->
-  <div class="section-sub">System Architecture — Scrape → summarise → score → serve</div>
+  <div class="section-sub">System Architecture: Scrape → summarise → score → serve</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Two-pass summarisation pipeline with continuous sentiment scoring</div>
     <div class="flowchart-caption">The interesting part is the <em>two-pass BART</em> in the middle. Many financial articles exceed BART's 1024-token context window, so we summarise chunks first, then summarise the chunk-summaries.</div>
@@ -2205,7 +2372,7 @@
 <div class="project-section proj-16" id="opsagent">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 11 · Personal Project · 2026</div>
+      <div class="proj-number">Project 12 · Personal Project · 2026</div>
       <div class="proj-title">OpsAgent:<br>Autonomous Browser Operator</div>
       <div class="proj-subtitle">Autonomous AI operator: plan-act-verify loop over a real browser, with approval gates and independent verification.</div>
     </div>
@@ -2238,7 +2405,7 @@
     <div class="metric-box"><div class="metric-val">0</div><div class="metric-label">LLMs in verifier</div></div>
   </div>
 
-    <div class="section-sub">System Architecture — Plan-act-verify loop</div>
+    <div class="section-sub">System Architecture: Plan-act-verify loop</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Request → plan → act in a real browser → verify against the system of record</div>
     <div class="flowchart-caption">The agent plans from retrieved policy, then acts in a real browser one step at a time. Risky actions pass an approval gate enforced in code. When it finishes, a verifier with no LLM re-reads the ERP before anything is reported as done.</div>
@@ -2368,12 +2535,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 9 — AUDIT INSIGHT
+     PROJECT 10 — AUDIT INSIGHT
 ========================================================= -->
 <div class="project-section proj-7" id="audit-insight">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 12 · Personal Project · 2025</div>
+      <div class="proj-number">Project 13 · Personal Project · 2025</div>
       <div class="proj-title">Audit Insight:<br>NLP Analytics for Audits</div>
       <div class="proj-subtitle">An end-to-end NLP pipeline that ingests raw audit observations, findings, and recommendations — then automatically classifies sentiment, discovers latent topics, and clusters similar documents for rapid triage. Built for teams that need to surface risk patterns from thousands of audit texts in minutes, not weeks.</div>
     </div>
@@ -2406,7 +2573,7 @@
     <div class="metric-box"><div class="metric-val">CLI+UI</div><div class="metric-label">Dual Interface</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Multi-path NLP analysis</div>
+  <div class="section-sub">System Architecture: Multi-path NLP analysis</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Parallel analysis pipeline: sentiment + topics + clustering</div>
     <div class="flowchart-caption">Raw audit observations flow through spaCy preprocessing, then split into three parallel analysis paths — RoBERTa sentiment, LDA topic modeling, and TF-IDF clustering — before converging in an interactive dashboard.</div>
@@ -2541,12 +2708,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 10 — CAREER COPILOT 2.0
+     PROJECT 11 — CAREER COPILOT 2.0
 ========================================================= -->
 <div class="project-section proj-8" id="career-copilot">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 13 · Personal Project · 2025</div>
+      <div class="proj-number">Project 14 · Personal Project · 2025</div>
       <div class="proj-title">Career Copilot 2.0:<br>AI Job Search OS</div>
       <div class="proj-subtitle">Not just another job tracker — a complete Career Operating System that transforms job search from scattered applications into a data-driven, AI-optimized conversion funnel. 11 intelligent modules powered by LangChain + FAISS + Groq LLaMA 3.</div>
     </div>
@@ -2579,7 +2746,7 @@
     <div class="metric-box"><div class="metric-val">LLaMA 3</div><div class="metric-label">LLM Backend</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — RAG matching + career funnel</div>
+  <div class="section-sub">System Architecture: RAG matching + career funnel</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Dual-path pipeline: resume RAG index + job board scraping</div>
     <div class="flowchart-caption">The resume is chunked and embedded into a FAISS index for RAG matching. Job descriptions flow through a separate scraping pipeline. Both paths converge at the Command Center dashboard.</div>
@@ -2729,12 +2896,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 11 — AIRFARE-ML
+     PROJECT 12 — AIRFARE-ML
 ========================================================= -->
 <div class="project-section proj-9" id="airfare-ml">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 14 · Personal Project · 2025</div>
+      <div class="proj-number">Project 15 · Personal Project · 2025</div>
       <div class="proj-title">AirFare-ML:<br>Airline Price Prediction</div>
       <div class="proj-subtitle">A production-grade machine learning system that predicts domestic airline ticket prices in India. 6 regression algorithms, advanced feature engineering, and Bayesian hyperparameter optimization. LightGBM achieves 93.91% R² with ₹689 MAE.</div>
     </div>
@@ -2767,7 +2934,7 @@
     <div class="metric-box"><div class="metric-val">6</div><div class="metric-label">Models Benchmarked</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Regression pipeline</div>
+  <div class="section-sub">System Architecture: Regression pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">End-to-end airline price prediction pipeline</div>
     <div class="flowchart-caption">Raw flight data enters on the left. Feature engineering transforms temporal and categorical variables. Six regression models are benchmarked with cross-validation. LightGBM emerges as the best performer.</div>
@@ -2922,12 +3089,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 12 — HASTKALA SETU
+     PROJECT 13 — HASTKALA SETU
 ========================================================= -->
 <div class="project-section proj-10" id="hasthkala-setu">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 15 · BITS Pilani Design Project · 2025–2026</div>
+      <div class="proj-number">Project 16 · BITS Pilani Design Project · 2025–2026</div>
       <div class="proj-title">Hastkala Setu:<br>Tradition × Technology</div>
       <div class="proj-subtitle">Dual-component academic project: ML pipeline for cross-cultural conflict resolution analysis (MANOVA, XGBoost, SHAP) + Flutter mobile app for Indian handicraft artisans with Hindi voice input.</div>
     </div>
@@ -2960,7 +3127,7 @@
     <div class="metric-box"><div class="metric-val">8</div><div class="metric-label">Artisans Tested</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Dual-track pipeline</div>
+  <div class="section-sub">System Architecture: Dual-track pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Parallel tracks: ML conflict analysis + Flutter artisan app</div>
     <div class="flowchart-caption">Two independent pipelines share a common research foundation. Track 1 analyzes conflict resolution patterns via ML. Track 2 empowers artisans with a Hindi-first mobile app.</div>
@@ -3115,12 +3282,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 13 — ROAD SAFETY NLP
+     PROJECT 14 — ROAD SAFETY NLP
 ========================================================= -->
 <div class="project-section proj-11" id="road-safety">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 16 · BITS Pilani Design Project · 2024–2025</div>
+      <div class="proj-number">Project 17 · BITS Pilani Design Project · 2024–2025</div>
       <div class="proj-title">Road Safety NLP:<br>Accident Severity Analysis</div>
       <div class="proj-subtitle">NLP-based classification of road accident severity from news articles. 4 data collection phases, 8 Hyderabad news outlets, spaCy NER for location extraction.</div>
     </div>
@@ -3153,7 +3320,7 @@
     <div class="metric-box"><div class="metric-val">4</div><div class="metric-label">Severity Levels</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Iterative data pipeline</div>
+  <div class="section-sub">System Architecture: Iterative data pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Multi-source scraping pipeline with NER extraction</div>
     <div class="flowchart-caption">Three data sources were tried and rejected before news articles proved viable. The pipeline scrapes 8 outlets, extracts text, runs spaCy NER for locations, classifies severity, and geocodes results.</div>
@@ -3302,12 +3469,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 14 — HYDERA ANALYTICS
+     PROJECT 15 — HYDERA ANALYTICS
 ========================================================= -->
 <div class="project-section proj-12" id="hydera-analytics">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 17 · Personal Project · 2025</div>
+      <div class="proj-number">Project 18 · Personal Project · 2025</div>
       <div class="proj-title">HydRERA Analytics:<br>Real Estate Intelligence</div>
       <div class="proj-subtitle">End-to-end data analytics platform for Hyderabad real estate. ELT pipeline (Python → PostgreSQL → dbt) powering four analytical modules with Power BI dashboards and ML-driven delay prediction.</div>
     </div>
@@ -3340,7 +3507,7 @@
     <div class="metric-box"><div class="metric-val">dbt</div><div class="metric-label">Transform Layer</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — ELT analytics pipeline</div>
+  <div class="section-sub">System Architecture: ELT analytics pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">End-to-end ELT pipeline with 4 analytical modules</div>
     <div class="flowchart-caption">Raw RERA data flows through Python ingestion into PostgreSQL. dbt transforms raw data into staging models and analytical marts. Power BI and Jupyter consume the marts for dashboards and ML analysis.</div>
@@ -3495,12 +3662,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 15 — KNOWLEDGE GRAPH RAG
+     PROJECT 16 — KNOWLEDGE GRAPH RAG
 ========================================================= -->
 <div class="project-section proj-13" id="kg-rag">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 18 · BITS Pilani Study Project · 2026</div>
+      <div class="proj-number">Project 19 · BITS Pilani Study Project · 2026</div>
       <div class="proj-title">Knowledge Graph RAG:<br>Legal AI for Indian Courts</div>
       <div class="proj-subtitle">Hybrid pipeline: Neo4j legal knowledge graph, Vespa hybrid search (BM25 + InLegalBERT), IRAC-constrained Mistral 7B. Benchmarked against GraphMERT on 1,000-case corpus.</div>
     </div>
@@ -3533,7 +3700,7 @@
     <div class="metric-box"><div class="metric-val">768-d</div><div class="metric-label">InLegalBERT</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Hybrid KG-RAG pipeline</div>
+  <div class="section-sub">System Architecture: Hybrid KG-RAG pipeline</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Knowledge Graph + Vespa hybrid retrieval → IRAC-constrained generation</div>
     <div class="flowchart-caption">A new case enters on the left. Entity extraction identifies statutes, parties, and legal concepts. Two parallel retrieval paths — Neo4j KG (structural) and Vespa (semantic) — converge to assemble context for IRAC-constrained Mistral 7B generation.</div>
@@ -3680,12 +3847,12 @@
 </div>
 
 <!-- =========================================================
-     PROJECT 16 — STEMCELLS DBMS
+     PROJECT 17 — STEMCELLS DBMS
 ========================================================= -->
 <div class="project-section proj-14" id="stemcells-dbms">
   <div class="proj-header">
     <div>
-      <div class="proj-number">Project 19 · Course Project · 2024</div>
+      <div class="proj-number">Project 20 · Course Project · 2024</div>
       <div class="proj-title">StemCells DBMS:<br>Donor Management System</div>
       <div class="proj-subtitle">Full-stack donor, patient, hospital, and staff management system. Flask + MySQL with dynamic dashboard and real-time entity counting.</div>
     </div>
@@ -3718,7 +3885,7 @@
     <div class="metric-box"><div class="metric-val">CRUD</div><div class="metric-label">Operations</div></div>
   </div>
 
-  <div class="section-sub">System Architecture — Full-stack CRUD application</div>
+  <div class="section-sub">System Architecture: Full-stack CRUD application</div>
   <div class="flowchart-wrap">
     <div class="flowchart-title">Flask + MySQL donor management pipeline</div>
     <div class="flowchart-caption">User interactions flow through a Flask server to MySQL. Four entity tables (Donors, Patients, Hospitals, Staff) feed a dynamic dashboard with real-time counts.</div>
