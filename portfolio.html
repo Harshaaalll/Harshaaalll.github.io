@@ -1980,12 +1980,12 @@
     </div>
     <div class="tldr-cell impact">
       <div class="tldr-label">The Impact</div>
-      <div class="tldr-text"><strong>14% reduction in Word Error Rate</strong> over baseline Whisper alone. Pipeline works on noisy real-world recordings thanks to the audio cleanup stage. Generalisable architecture — swap IndicBERT for any MLM and it works for other languages.</div>
+      <div class="tldr-text"><strong>14% Word Error Rate</strong> on zero-shot Urdu, with IndicBERT correcting Whisper's output. Pipeline works on noisy real-world recordings thanks to the audio cleanup stage. Generalisable architecture — swap IndicBERT for any MLM and it works for other languages.</div>
     </div>
   </div>
 
   <div class="metrics-row">
-    <div class="metric-box"><div class="metric-val">14%</div><div class="metric-label">WER reduction</div></div>
+    <div class="metric-box"><div class="metric-val">14%</div><div class="metric-label">Word Error Rate</div></div>
     <div class="metric-box"><div class="metric-val">-10dB</div><div class="metric-label">Noise reduction</div></div>
     <div class="metric-box"><div class="metric-val">16kHz</div><div class="metric-label">Resampled rate</div></div>
     <div class="metric-box"><div class="metric-val">0.4</div><div class="metric-label">MLM threshold</div></div>
@@ -2086,7 +2086,7 @@
       <rect x="820" y="265" width="240" height="70" rx="8" fill="#1a1a24" stroke="#4fc3a1" stroke-width="2"/>
       <text x="940" y="290" text-anchor="middle" fill="#4fc3a1" font-size="12" font-weight="700">✓  Final Transcription</text>
       <text x="940" y="308" text-anchor="middle" fill="#a09e9a" font-size="10">WER tracked vs reference</text>
-      <text x="940" y="324" text-anchor="middle" fill="#a09e9a" font-size="10">↓ 14% over Whisper alone</text>
+      <text x="940" y="324" text-anchor="middle" fill="#a09e9a" font-size="10">WER 14%</text>
 
       <!-- Loop back annotation -->
       <path d="M 720 340 Q 720 400 410 400 Q 150 400 150 360" fill="none" stroke="#f5a623" stroke-width="1" stroke-dasharray="4 3"/>
@@ -2129,7 +2129,7 @@
     <div class="wf-step">
       <div class="wf-step-num">06</div>
       <div class="wf-step-title">Measure WER</div>
-      <div class="wf-step-desc">Word Error Rate is computed against gold-standard transcripts. The two-stage pipeline produces ~14% lower WER than baseline Whisper alone — significant for a low-resource language.</div>
+      <div class="wf-step-desc">Word Error Rate is computed against gold-standard transcripts. The two-stage pipeline reaches a 14% Word Error Rate, a usable level for a low-resource language.</div>
       <div class="wf-step-tech">jiwer · WER metric</div>
     </div>
   </div>
